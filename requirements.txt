@@ -1,0 +1,33 @@
+# --- Chainlit frontend ---
+chainlit==2.11.1
+SQLAlchemy==2.0.51
+
+# --- MySQL ---
+# database.py uses mysql.connector directly (sync).
+# Chainlit's SQLAlchemyDataLayer needs an async driver for MySQL -> aiomysql.
+mysql-connector-python==26.7.0
+aiomysql==0.3.2
+
+# --- Auth ---
+bcrypt==5.0.0
+
+# --- Config / env ---
+python-dotenv==1.2.2
+
+# --- LLM (Gemini via google-genai) ---
+google-genai==2.16.0
+
+# --- Document ingestion ---
+unstructured-client==0.46.1
+unstructured==0.25.2
+chonkie==1.7.0
+transformers==4.46.3
+pytesseract==0.3.13
+pillow==12.3.0
+pdf2image==1.17.0
+
+# --- Vector DB + embeddings + reranking ---
+qdrant-client==1.19.0
+sentence-transformers==3.3.1
+fastembed==0.8.0
+torch==2.13.0
